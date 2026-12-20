@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there, I'm SaffronValencia 👋
 
-<!--
-**SaffronValencia/SaffronValencia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · Python, Go & Rust
 
-Here are some ideas to get you started:
+> Morning — Security engineer · Julia · native French, learning Danish · indie games 🧪 🙌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- clean code
+- databases
+- C++, Dart, Ruby, Perl, C++ & Python
+- 🧪 Exploring automation
+- 📚 Learning R and Kotlin
+- 💬 Ask me about open source
+- 🌱 Learning Slovak and Hungarian
+- Big on board games
+- Trying to keep the plants alive
+
+_That's all for now — have a great day._
